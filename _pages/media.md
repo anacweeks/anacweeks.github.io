@@ -8,7 +8,7 @@ nav_order: 6
 ---
 **Interviews and media coverage**
 
-Delgado, Kasia. The i Paper. "[The signs you’re married to a manchild – and what to do about it](https://inews.co.uk/inews-lifestyle/signs-married-manchild-what-do-about-4845619)." 9 November 2026.
+Delgado, Kasia. The i Paper. "[The signs you’re married to a manchild – and what to do about it](https://inews.co.uk/inews-lifestyle/signs-married-manchild-what-do-about-4845619)." 9 November 2026. 
 
 Phillips, Sarah. The Guardian. "[‘Whose job is it to empty the dishwasher?’ Experts on the conversations every couple needs to have](https://www.theguardian.com/lifeandstyle/2026/sep/28/how-couples-can-divide-household-chores-mental-load)." 28 September 2026.
 
