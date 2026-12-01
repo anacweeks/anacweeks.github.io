@@ -14,6 +14,9 @@ nav_order: 3
 <nav class="research-jump" aria-label="Research sections"><a href="#articles">Peer-reviewed articles</a> · <a href="#working-papers">Working papers and research in progress</a> · <a href="#other-contributions">Chapters and other contributions</a> · <a href="#book-reviews">Book reviews</a></nav>
 <h2 id="articles" class="research-section">Peer-reviewed articles</h2>
 <div class="research-entry">
+<p>Smith, Jessica, Susan Franceschet, and Ana Catalano Weeks. “Motherhood Penalties in Politics: A Framework for Analysis.” Accepted, <em>Journal of European Public Policy</em>.</p>
+</div>
+<div class="research-entry">
 <p>Merullo, Rossella and Ana Catalano Weeks. 2026. “Women’s Leadership and the Expansion of Populist Radical Right Party Agendas.” <em>Politics and Governance</em>.</p>
 <p class="research-links"><a href="/assets/pdf/Merullo%20Weeks%202026.pdf">PDF</a> · <a href="https://doi.org/10.17645/pag.12520">Published article</a></p>
 </div>
