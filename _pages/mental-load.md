@@ -20,6 +20,7 @@ The quiz lets you compare your own mental load with findings from our research o
 - [The Political Consequences of the Mental Load](https://doi.org/10.1093/esr/jcaf019).
 - [Crowded Out: The Influence of Mental Load Priming on Intentions to Participate in Public Life](https://doi.org/10.1017/S0007123424000826), with Anna Helgøy.
 - [Take a Load Off? Not for Mothers: Gender, Cognitive Labor, and the Limits of Time and Money](https://doi.org/10.1177/23780231251384527), with Helen Kowalewska and Leah Ruppanner.
+- [Who makes the holiday magic? The mental load of parents in the United States](https://www.bath.ac.uk/publications/who-makes-the-holiday-magic-the-mental-load-of-parents-in-the-united-states/?googsrc=ai-uk), with Reilly Kincaid and Leah Ruppanner.
 
 ## Future Leaders Fellowship
 
