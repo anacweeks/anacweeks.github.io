@@ -9,7 +9,7 @@ nav_order: 6
 **Interviews and media coverage**
 
 Hogenboom, Melissa. BBC News. "[Christmas's unseen work can fall unfairly on women. Here's how to share the magic-making load
-]"(https://www.bbc.co.uk/future/article/20261214-seven-ways-to-share-christmas-magic-making-more-fairly)." 15 December 2026.
+](https://www.bbc.co.uk/future/article/20261214-seven-ways-to-share-christmas-magic-making-more-fairly)." 15 December 2026.
 
 Delgado, Kasia. The i Paper. "[The signs you’re married to a manchild – and what to do about it](https://inews.co.uk/inews-lifestyle/signs-married-manchild-what-do-about-4845619)." 9 November 2026. 
 
