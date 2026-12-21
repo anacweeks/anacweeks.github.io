@@ -79,6 +79,8 @@ Proudfoot, Shannon. Macleans. [Why Male Political Leaders Pursue Gender Quota La
 
 **Blogs I've written**
 
+Merullo, Rossella and Ana Catalano Weeks. "[Repackaging the radical right? Women leaders, communal language and the normalisation of exclusionary politics](https://www.alignplatform.org/resources/repackaging-the-radical-right-women-leaders-communal-language-and-the-normalisation-of-exclusionary-politics/)." 16 December 2026. ALIGN.
+
 Weeks, Ana Catalano and Anna Nordnes Helgøy. "[Being a councillor is still a difficult career for women – why this matters for democracy](https://theconversation.com/being-a-councillor-is-still-a-difficult-career-for-women-why-this-matters-for-democracy-290273). 3 September 2026. The Conversation.
 
 Ruppanner, Leah, Ana Catalano Weeks and Helen Kowalewska. "[Earning more doesn’t lighten mothers’ mental loads – they do more regardless](https://theconversation.com/earning-more-doesnt-lighten-mothers-mental-loads-they-do-more-regardless-268486)" 5 November 2025. The Conversation.
