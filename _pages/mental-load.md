@@ -26,4 +26,6 @@ The quiz lets you compare your own mental load with findings from our research o
 
 In 2026, I was awarded a UKRI Future Leaders Fellowship for *Invisible Burdens, Visible Gaps: The Mental Load and Gendered Citizenship*. This project examines how the mental load shapes gender inequalities in political participation and public life.
 
+[Visit the fellowship project page at the University of Bath](https://www.bath.ac.uk/projects/invisible-burdens-visible-gaps-the-mental-load-and-gendered-citizenship/)
+
 [Explore all my research](/publications/) · [Read media coverage](/media/)
