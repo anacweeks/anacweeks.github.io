@@ -8,6 +8,10 @@ nav_order: 6
 ---
 **Interviews and media coverage**
 
+Elsesser, Kim. Forbes. "[Moms Say They Carry The Holiday Mental Load, Dads Say It’s Shared, New Study Finds](https://www.forbes.com/sites/kimelsesser/2026/12/17/moms-say-they-carry-the-holiday-mental-load-dads-say-its-shared-new-study-finds/)." 17 December 2026.
+
+Hanson, Kait. Scary Mommy. "[New Study Suggests Moms Carry The Holiday Mental Load & Like, No Duh](https://www.scarymommy.com/parenting/moms-holiday-mental-load-study)." 16 December 2026.
+
 Hogenboom, Melissa. BBC News. "[Christmas's unseen work can fall unfairly on women. Here's how to share the magic-making load
 ](https://www.bbc.co.uk/future/article/20261214-seven-ways-to-share-christmas-magic-making-more-fairly)." 15 December 2026.
 
