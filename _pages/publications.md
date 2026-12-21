@@ -189,8 +189,8 @@ nav_order: 3
 <p>Weeks, Ana Catalano, with Jessica C. Smith and Jorge Fernandes. "The Enduring Value of Gender Affinity: Women's Support for Women Candidates Persists in High-Information Settings." <em>Working paper.</em></p>
 <p class="research-links"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7776918">SSRN</a></p>
 <details class="research-abstract">
-<summary>Abstract summary</summary>
-<p>A preregistered conjoint experiment with 5,000 Spanish voters tests whether agreement with a candidate’s policies conditions women’s preference for women candidates. Policy agreement strongly shapes candidate choice, but women retain a modest preference for women candidates even when voters receive detailed information on the candidates’ positions. That preference does not systematically weaken as policy disagreement increases, including on gender-related issues.</p>
+<summary>Abstract</summary>
+<p>Does women's preference for women candidates depend on policy agreement? One explanation for gender affinity effects in politics, in which women prefer women over men candidates, is that women expect women politicians to better represent their policy preferences. We test this by assessing whether women's relative support for women candidates varies with candidates' positions and their congruence with respondents' preferences. Drawing on a preregistered conjoint experiment with 5,000 Spanish voters, we measure respondents' policy preferences and randomly vary candidate gender and positions on economic left-right, GAL-TAN, and gender-related issues. We find that women are more likely to support women candidates even when detailed policy information is available. Policy congruence strongly shapes candidate choice, but we find no evidence that the woman-candidate advantage systematically weakens as disagreement increases, including on gender-related issues. Our findings show that strong preferences for policy agreement can coexist with a modest, additional preference for women candidates.</p>
 </details>
 </div>
 <div class="research-entry">
